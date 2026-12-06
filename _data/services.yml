@@ -1,0 +1,7 @@
+# Listed on the about page (enable with `services: true` in _pages/about.md).
+- role: Program Committee
+  venues:
+    - name: POPL 2027
+      url: https://conf.researchr.org/home/POPL-2027
+    - name: PLDI 2026
+      url: https://pldi26.sigplan.org/

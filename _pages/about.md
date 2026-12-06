@@ -17,8 +17,13 @@ news: false  # includes a list of news items
 latest_posts: false  # includes a list of the newest posts
 selected_papers: false # includes a list of papers marked as "selected={true}"
 all_papers: true
+services: true  # includes the list in _data/services.yml
 social: true  # includes social icons at the bottom of the page
 ---
+
+I am a compiler engineer at [FuriosaAI](https://furiosa.ai/), where I develop compilers for AI accelerators built on the [Tensor Contraction Processor (TCP)](https://furiosa.ai/architecture) architecture.
+
+Before joining FuriosaAI, my Ph.D. research focused on programming languages, especially formal verification of compilers and programming language semantics.
 
 {% comment %}
 Write your biography here. Tell the world about yourself. Link to your favorite [subreddit](http://reddit.com). You can put a picture in, too. The code is already in, just name your picture `prof_pic.jpg` and put it in the `img/` folder.

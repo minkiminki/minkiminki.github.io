@@ -78,6 +78,12 @@ layout: default
             <h2><a href="{{ '/publications/' | relative_url }}" style="color: inherit;">selected publications</a></h2>
             {%- include selected_papers.html %}
           {%- endif %}
+
+          <!-- Services -->
+          {% if page.services -%}
+            <h2>services</h2>
+            {%- include services.html %}
+          {%- endif %}
         </article>
 
 </div>

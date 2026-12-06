@@ -239,13 +239,19 @@ defaults:
       sitemap: false
 
 # -----------------------------------------------------------------------------
+# Sass
+# -----------------------------------------------------------------------------
+
+# The theme's stylesheets use Sass features that Dart Sass now warns about.
+sass:
+  silence_deprecations: [import, global-builtin, color-functions]
+
+# -----------------------------------------------------------------------------
 # Jekyll Minifier
 # -----------------------------------------------------------------------------
 
 jekyll-minifier:
   exclude: ['robots.txt']
-  uglifier_args:
-    harmony: true
 
 # -----------------------------------------------------------------------------
 # Jekyll Archives
