@@ -24,6 +24,8 @@ layout: default
                     {% include cv/nested_list.html %}
                   {% elsif entry.type == "time_table" %}
                    {% include cv/time_table.html %}
+                  {% elsif entry.type == "services" %}
+                    {% include services.html list_class="card-text font-weight-light list-group list-group-flush" item_class="list-group-item" %}
                   {% else %}
                     {{ entry.contents }}
                   {% endif %}

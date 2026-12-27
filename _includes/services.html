@@ -1,6 +1,6 @@
-          <ul class="services">
+          <ul class="{{ include.list_class | default: 'services' }}">
             {%- for service in site.data.services %}
-            <li>
+            <li{% if include.item_class %} class="{{ include.item_class }}"{% endif %}>
               {{ service.role }}:
               {% for venue in service.venues -%}
               <a href="{{ venue.url }}">{{ venue.name }}</a>{% unless forloop.last %}, {% endunless %}

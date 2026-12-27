@@ -48,6 +48,12 @@ layout: default
               </div>
 
               <div class="contact-note">
+                {%- if site.email %}
+                Work: <a href="mailto:{{ site.email | encode_email }}">{{ site.email }}</a>
+                {%- endif %}
+                {%- if site.email_personal %}
+                <br>Personal: <a href="mailto:{{ site.email_personal | encode_email }}">{{ site.email_personal }}</a>
+                {%- endif %}
                 {{ site.contact_note }}
               </div>
 

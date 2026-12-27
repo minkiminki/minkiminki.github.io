@@ -79,6 +79,10 @@
       year: 2015-now
       description: A beautiful, simple, clean, and responsive Jekyll theme for academics.
 
+- title: Services
+  enabled: true
+  type: services  # rendered from _data/services.yml
+
 - title: Honors and Awards
   enabled: true
   type: list
