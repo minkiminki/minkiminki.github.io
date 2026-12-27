@@ -49,10 +49,11 @@ layout: default
 
               <div class="contact-note">
                 {%- if site.email_personal %}
-                Personal: <a href="mailto:{{ site.email_personal | encode_email }}">{{ site.email_personal }}</a>
+                <a href="mailto:{{ site.email_personal | encode_email }}">Personal email</a>
                 {%- endif %}
+                {%- if site.email_personal and site.email %} · {% endif %}
                 {%- if site.email %}
-                <br>Work: <a href="mailto:{{ site.email | encode_email }}">{{ site.email }}</a>
+                <a href="mailto:{{ site.email | encode_email }}">Work email</a>
                 {%- endif %}
                 {{ site.contact_note }}
               </div>
